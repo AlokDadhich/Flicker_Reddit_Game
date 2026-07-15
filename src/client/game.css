@@ -1,0 +1,26 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  overscroll-behavior: none;
+  touch-action: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+body {
+  color: rgba(124, 255, 178, 0.87);
+  background-color: #0b0f0c;
+}
+
+#app {
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  touch-action: none;
+}
+
+#game-container {
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+}

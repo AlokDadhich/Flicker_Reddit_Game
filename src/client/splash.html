@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <link rel="stylesheet" type="text/css" href="splash.css" />
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, width=device-width, height=device-height, user-scalable=0"
+    />
+    <title>Flicker</title>
+  </head>
+  <body class="app">
+    <div class="backdrop"></div>
+    <div class="content">
+      <h1 class="logo">FLICKER</h1>
+      <p class="tagline">ESCAPE THE ROOM</p>
+      <p class="greeting" id="greeting"></p>
+      <p class="pitch">Daily challenges, freestyle rooms, and 5 maze layouts</p>
+    </div>
+    <div>
+      <button class="start-button" id="start-button">START</button>
+    </div>
+    <footer class="footer">
+      <div class="footer-link" tabindex="0" id="docs-link">Docs</div>
+      <span class="divider">|</span>
+      <div class="footer-link" tabindex="0" id="playtest-link">r/Devvit</div>
+      <span class="divider">|</span>
+      <div class="footer-link" tabindex="0" id="discord-link">Discord</div>
+    </footer>
+    <script type="module" src="splash.ts" defer></script>
+  </body>
+</html>
